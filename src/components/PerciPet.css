@@ -20,7 +20,7 @@
     background: transparent;
     cursor: grab;
     touch-action: none;
-    animation: perci-pet-bob 3.2s ease-in-out infinite;
+    animation: perci-pet-bob 3.2s ease-in-out;
 }
 .perci-pet-avatar:active { cursor: grabbing; }
 .perci-pet-avatar img {
@@ -32,7 +32,7 @@
     -webkit-user-drag: none;
 }
 .perci-pet-avatar.is-working { animation: perci-pet-wiggle 0.7s ease-in-out infinite; }
-.perci-pet-avatar.is-alert { animation: perci-pet-bob 1.1s ease-in-out infinite; }
+.perci-pet-avatar.is-alert { animation: perci-pet-bob 1.1s ease-in-out 3; }
 
 .perci-pet-dot {
     position: absolute;
@@ -45,7 +45,7 @@
     background: #22c55e;
 }
 .perci-pet-dot.is-working { background: #eab308; }
-.perci-pet-dot.is-alert { background: #ef4444; animation: perci-pet-pulse 1s ease-in-out infinite; }
+.perci-pet-dot.is-alert { background: #ef4444; animation: perci-pet-pulse 1s ease-in-out 3; }
 
 .perci-pet-bubble {
     pointer-events: auto;

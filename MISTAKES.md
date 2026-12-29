@@ -1,3 +1,5 @@
+**2026-12-28 — First browser fixture omitted restored windows | Synthetic records lacked modeId and used isMinimized instead of state | Early isolation measurements missed dashboard node pulses | Check hydration schema and verify nine restored windows visually before comparing builds. Corrected in the Electron run.**
+
 **2026-10-10: Historical firstActivationMs was not true view readiness | Harness waited for exact generic Loading… while Suspense includes the tool title | Existing timing field cannot support first-ready claims | Record a separate first-committed-view check, explicitly distinguish backend/editor readiness, and retain old records without relabeling them.**
 
 **2026-10-10: Final header contrast check found the Skills glyph below 3:1 in Light | Branded CSS hardcoded orange overrode the inherited scoped accent | Acceptance failed before timing; preserved the failed candidate and rebuilt with an explicit theme-primary glyph | Inspect actual computed icon colors and backgrounds, including branded overrides, before accepting icon-only navigation.**
